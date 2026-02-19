@@ -1,0 +1,121 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f0f0;
+    margin: 0;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+
+.columna-izquierda h1 {
+    font-size: 24px;
+    margin: 0 0 5px 0;
+}
+
+.columna-izquierda h2 {
+    font-size: 16px;
+    font-weight: normal;
+    border-bottom: 2px solid #5c4c18;
+    padding-bottom: 10px;
+    margin-top: 0;
+    color: #ecf0f1;
+}
+
+.descripcion {
+    font-size: 14px;
+    line-height: 1.5;
+    margin: 20px 0;
+    background-color: #5c4c18;
+    padding: 10px;
+    border-left: 3px solid #5c4c18;
+}
+
+.contacto p {
+    font-size: 14px;
+    margin: 10px 0;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+
+.columna-derecha h3 {
+    color: #143e22;
+    border-bottom: 2px solid #5c4c18;
+    padding-bottom: 5px;
+    margin-top: 0;
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+
+.item {
+    margin-bottom: 20px;
+}
+
+.item p {
+    margin: 5px 0;
+    font-size: 14px;
+}
+
+.fecha {
+    background-color: #ecf0f1;
+    padding: 3px 10px;
+    border-radius: 15px;
+    font-size: 12px;
+    color: #143e22;
+    float: right;
+}
+
+.institucion {
+    font-style: italic;
+    color: #7f8c8d;
+}
+
+.descripcion-item {
+    margin-top: 5px;
+    padding-left: 10px;
+    border-left: 2px solid #5c4c18;
+    color: #143e22;
+}
+
+.foto {
+    border-radius: 50%;
+    overflow: hidden;
+    margin: 0 auto 15px auto; 
+    border: 3px solid #5c4c18;
+    background-color: #ecf0f1; 
+}
+
+.foto img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+
+    .contenedor {
+    width: 900px;
+    background-color: white;
+    border: 1px solid #ccc;
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.columna-derecha {
+    width: 70%;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.columna-izquierda {
+    width: 30%;
+    background-color: #143e22;
+    color: white;
+    padding: 20px;
+    box-sizing: border-box;
+}
+}
+@media (min-width:625px) {}
+
+
