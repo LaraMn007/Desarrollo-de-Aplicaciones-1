@@ -5,6 +5,7 @@ body {
     margin: 0;
     padding: 20px;
     display: flex;
+    flex-wrap: wrap; /*permite que el contenedor se adapte a la pantalla*/
     justify-content: center;
 
 .columna-izquierda h1 {
@@ -94,12 +95,13 @@ body {
 }
 
 
-    .contenedor {
+.contenedor {
     width: 900px;
     background-color: white;
     border: 1px solid #ccc;
     display: flex;
     flex-wrap: wrap;
+    min-width: 550px;
 }
 
 .columna-derecha {
@@ -116,6 +118,21 @@ body {
     box-sizing: border-box;
 }
 }
-@media (min-width:625px) {}
+@media (max-width:551px) {
 
-
+.columna-izquierda{
+    width: 214px;
+}
+.contenedor {
+    width: 100%;
+}
+.descripcion {
+    width: 110px;
+}
+body{
+    width: 750px;
+}
+.columna-derecha{
+    width: 700px;
+}
+}
